@@ -1,3 +1,5 @@
+package Task_3;
+
 public class Treadmill {
     private int length;
 

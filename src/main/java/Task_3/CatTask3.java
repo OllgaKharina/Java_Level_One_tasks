@@ -1,3 +1,5 @@
+package Task_3;
+
 public class CatTask3 implements Participant {
     private String name;
     private int maxLength;

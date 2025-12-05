@@ -1,3 +1,9 @@
+import Task_1.Employee;
+import Task_2.Animal;
+import Task_2.Cat;
+import Task_2.Dog;
+import Task_3.*;
+
 public class Main {
     public static void main(String[] args) {
 
@@ -10,7 +16,7 @@ public class Main {
         employees[4] = new Employee("Кузнецов Василий Алексеевич", "Менеджер", "kuznetzov@mail.com", "+996700002548", 50000, 41);
 
         for (Employee employee : employees) {
-            if (employee.age > 40) {
+            if (employee.getAge() > 40) {
                 employee.printInfo();
             }
         }
