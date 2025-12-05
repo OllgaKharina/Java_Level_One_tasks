@@ -1,9 +1,11 @@
+package Task_2;
+
 public class Animal {
     String  name;
     int maxRunDistance;
     int maxSwimDistance;
 
-    static int animalsCount = 0;
+    public static int animalsCount = 0;
 
 
     public Animal(String name) {

@@ -1,15 +1,16 @@
-public class Robot implements Participant {
+package Task_3;
+
+public class Human implements Participant {
     private String name;
     private int maxLength;
     private int maxHeight;
     private boolean isАctive = true;
 
-    public Robot(String name, int maxLength, int  maxHeight) {
+    public Human(String name, int maxLength, int  maxHeight) {
         this.name = name;
         this.maxLength = maxLength;
         this.maxHeight =  maxHeight;
     }
-
     public void run(int distance) {
         if (distance <=  maxLength) {
             System.out.println(name + " пробежал " + distance + " м");
@@ -31,6 +32,4 @@ public class Robot implements Participant {
     public boolean isActive() {
         return isАctive;
     }
-
-
 }

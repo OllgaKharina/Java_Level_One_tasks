@@ -1,5 +1,7 @@
+package Task_2;
+
 public class Cat extends Animal {
-    static int catsCount;
+    public static int catsCount;
 
     public Cat(String name) {
         super(name);

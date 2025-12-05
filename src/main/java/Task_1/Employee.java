@@ -1,10 +1,12 @@
+package Task_1;
+
 public class Employee {
 String fullName;
 String position;
 String email;
 String phone;
 int salary;
-int  age;
+private int age;
 
 public Employee(String fullName, String position, String email, String phone, int salary, int age) {
     this.fullName = fullName;
@@ -13,6 +15,10 @@ public Employee(String fullName, String position, String email, String phone, in
     this.phone = phone;
     this.salary = salary;
     this.age = age;
+}
+
+public int getAge() {
+    return age;
 }
 
 public void printInfo() {
